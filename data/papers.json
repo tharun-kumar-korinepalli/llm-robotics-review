@@ -804,7 +804,7 @@
   },
   {
     "id": 74,
-    "category": "Scene Understanding and Perception",
+    "category": "Scene Understanding",
     "work": "Embodied-CLIP",
     "year": 2022,
     "lm_role": "Frozen visual encoder",
@@ -815,7 +815,7 @@
   },
   {
     "id": 75,
-    "category": "Scene Understanding and Perception",
+    "category": "Scene Understanding",
     "work": "ConceptGraphs",
     "year": 2024,
     "lm_role": "Edge labeler and graph query",
@@ -826,7 +826,7 @@
   },
   {
     "id": 76,
-    "category": "Scene Understanding and Perception",
+    "category": "Scene Understanding",
     "work": "3D-LLM",
     "year": 2023,
     "lm_role": "3D question answerer",
@@ -837,7 +837,7 @@
   },
   {
     "id": 77,
-    "category": "Scene Understanding and Perception",
+    "category": "Scene Understanding",
     "work": "3DLLM-Mem",
     "year": 2025,
     "lm_role": "Memory-augmented reasoner",
@@ -848,7 +848,7 @@
   },
   {
     "id": 78,
-    "category": "Scene Understanding and Perception",
+    "category": "Scene Understanding",
     "work": "ReMEmbR",
     "year": 2025,
     "lm_role": "Memory builder and retriever",
@@ -859,7 +859,7 @@
   },
   {
     "id": 79,
-    "category": "Scene Understanding and Perception",
+    "category": "Scene Understanding",
     "work": "Target-Aware Change Detection",
     "year": 2026,
     "lm_role": "Gated scene reasoner",
