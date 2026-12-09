@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite the paper."
+title: "From Planning to Safety: A Technical Taxonomy of Language Models in Robotics"
+type: dataset
+authors:
+  - family-names: Korine Palli
+    given-names: Tharun Kumar
+    affiliation: "Technologietransferzentrum Kitzingen (TTZ-KT), Technische Hochschule Würzburg-Schweinfurt (THWS)"
+  - family-names: Kranz
+    given-names: Philipp
+    affiliation: "Technologietransferzentrum Kitzingen (TTZ-KT), Technische Hochschule Würzburg-Schweinfurt (THWS)"
+  - family-names: Schaffernicht
+    given-names: Erik
+    affiliation: "Technologietransferzentrum Kitzingen (TTZ-KT), Technische Hochschule Würzburg-Schweinfurt (THWS)"
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "From Planning to Safety: A Technical Taxonomy of Language Models in Robotics"
+  authors:
+    - family-names: Korine Palli
+      given-names: Tharun Kumar
+    - family-names: Kranz
+      given-names: Philipp
+    - family-names: Schaffernicht
+      given-names: Erik
+  journal: "Robotics and Autonomous Systems"
+  year: 2026
+  notes: "Manuscript under review."

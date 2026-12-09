@@ -1,0 +1,35 @@
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{times}
+\usetikzlibrary{arrows.meta,shapes.geometric}
+\definecolor{txt}{HTML}{2D3A4A}\definecolor{arr}{HTML}{8798AA}
+\definecolor{bF}{HTML}{EBF3FB}\definecolor{bD}{HTML}{C3D5E8}
+\definecolor{gF}{HTML}{EBF6EE}\definecolor{gD}{HTML}{C3E0C8}
+\definecolor{yF}{HTML}{FDF5E8}\definecolor{yD}{HTML}{D9962B}
+\definecolor{pF}{HTML}{F3ECFA}\definecolor{pD}{HTML}{D4C3E6}
+\definecolor{rF}{HTML}{FBEBF1}\definecolor{rD}{HTML}{E4C0CC}
+\definecolor{tF}{HTML}{E9F6F6}\definecolor{tD}{HTML}{B9DEDD}
+\definecolor{kF}{HTML}{F1F2F5}\definecolor{kD}{HTML}{CDD1D9}
+\hyphenpenalty=10000
+\begin{document}
+\begin{tikzpicture}[font=\fontsize{24}{28}\selectfont,
+ box/.style={rounded corners=6pt,line width=1.6pt,minimum width=214pt,minimum height=70pt,align=center,text=txt},
+ llm/.style={box,fill=yF,draw=yD,line width=2.6pt},
+ dec/.style={diamond,aspect=2.6,line width=1.6pt,fill=kF,draw=kD,align=center,text=txt,inner sep=1pt,minimum width=0pt,inner xsep=0pt},
+ a/.style={-{Triangle[length=17pt,width=17pt]},line width=1.6pt,draw=arr},
+ lab/.style={font=\fontsize{24}{28}\selectfont,text=txt}]
+\node[box,fill=bF,draw=bD] (e) at (0pt,0pt) {Perceive\\Environment};
+\node[box,fill=gF,draw=gD] (d) at (280pt,0pt) {Describe State\\in Text};
+\node[llm] (m) at (280pt,-124pt) {LLM Generates\\Plan};
+\node[box,fill=pF,draw=pD] (x) at (0pt,-124pt) {Execute Next\\Action};
+\node[dec] (q) at (0pt,-248pt) {Action OK?};
+\node[box,fill=tF,draw=tD] (f) at (280pt,-248pt) {Describe Failure\\to LLM};
+\node[box,fill=kF,draw=kD] (o) at (0pt,-372pt) {Task Done};
+\draw[a] (e.east) -- (d.west);
+\draw[a] (d.south) -- (m.north);
+\draw[a] (m.west) -- (x.east);
+\draw[a] (x.south) -- (q.north);
+\draw[a] (q.east) -- node[lab,pos=0.4,above=3pt]{No} (f.west);
+\draw[a] (f.north) -- node[lab,pos=0.4,right=3pt]{Replan} (m.south);
+\draw[a] (q.south) -- node[lab,pos=0.4,right=3pt]{Yes} (o.north);
+\end{tikzpicture}
+\end{document}

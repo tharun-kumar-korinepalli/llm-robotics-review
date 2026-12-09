@@ -1,0 +1,30 @@
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{times}
+\usetikzlibrary{arrows.meta,shapes.geometric}
+\definecolor{txt}{HTML}{2D3A4A}\definecolor{arr}{HTML}{8798AA}
+\definecolor{bF}{HTML}{EBF3FB}\definecolor{bD}{HTML}{C3D5E8}
+\definecolor{gF}{HTML}{EBF6EE}\definecolor{gD}{HTML}{C3E0C8}
+\definecolor{yF}{HTML}{FDF5E8}\definecolor{yD}{HTML}{D9962B}
+\definecolor{pF}{HTML}{F3ECFA}\definecolor{pD}{HTML}{D4C3E6}
+\definecolor{rF}{HTML}{FBEBF1}\definecolor{rD}{HTML}{E4C0CC}
+\definecolor{tF}{HTML}{E9F6F6}\definecolor{tD}{HTML}{B9DEDD}
+\definecolor{kF}{HTML}{F1F2F5}\definecolor{kD}{HTML}{CDD1D9}
+\hyphenpenalty=10000
+\begin{document}
+\begin{tikzpicture}[font=\fontsize{24}{28}\selectfont,
+ box/.style={rounded corners=6pt,line width=1.6pt,minimum width=252pt,minimum height=70pt,align=center,text=txt},
+ llm/.style={box,fill=yF,draw=yD,line width=2.6pt},
+ dec/.style={diamond,aspect=2.6,line width=1.6pt,fill=kF,draw=kD,align=center,text=txt,inner sep=1pt,minimum width=0pt,inner xsep=0pt},
+ a/.style={-{Triangle[length=17pt,width=17pt]},line width=1.6pt,draw=arr},
+ lab/.style={font=\fontsize{24}{28}\selectfont,text=txt}]
+\node[box,fill=bF,draw=bD] (e) at (0pt,0pt) {Robot Explores\\Environment};
+\node[box,fill=gF,draw=gD] (b) at (314pt,0pt) {Build Scene Graph\\or Labeled Map};
+\node[llm] (q) at (314pt,-118pt) {LLM Queries\\Representation};
+\node[llm] (g) at (0pt,-118pt) {LLM Generates\\Plan};
+\node[box,fill=rF,draw=rD] (x) at (0pt,-236pt) {Robot Executes};
+\draw[a] (e.east) -- (b.west);
+\draw[a] (b.south) -- (q.north);
+\draw[a] (q.west) -- (g.east);
+\draw[a] (g.south) -- (x.north);
+\end{tikzpicture}
+\end{document}

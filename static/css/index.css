@@ -1,0 +1,25 @@
+body{font-family:'Noto Sans',sans-serif}
+.publication-title{font-family:'Google Sans',sans-serif}
+.publication-authors{font-family:'Google Sans',sans-serif}
+.publication-authors a{color:hsl(204,86%,53%)!important}
+.publication-venue{color:#555;margin-top:.5rem;font-family:'Google Sans',sans-serif}
+.publication-links{margin-top:1rem}
+.link-block a{margin:5px 2px}
+.author-block{display:inline-block}
+.teaser .hero-body{padding-top:0;padding-bottom:3rem}
+.teaser img{width:100%;display:block}
+.teaser .subtitle{font-size:1rem;margin-top:1rem}
+figure.image img,.card-image img{width:100%;height:auto;display:block}
+figure.image figcaption,figcaption{font-size:.9rem;color:#555;text-align:center;margin-top:.5rem}
+figure.prisma img{max-width:560px;margin:0 auto}
+.card{height:100%}
+.table.mx-auto{margin-left:auto;margin-right:auto}
+.papers{max-height:80vh;overflow:auto;border:1px solid #dbdbdb;border-radius:4px}
+.papers table{font-size:.85rem}
+.papers thead th{position:sticky;top:0;background:#fafafa;z-index:1}
+.papers .ref{font-size:.75rem;color:#666;margin:.25rem 0 0}
+.box ul{margin-top:.5rem}
+.bibtex-header{display:flex;align-items:center;justify-content:space-between}
+.bibtex-header .title{margin-bottom:0}
+pre{white-space:pre-wrap}
+@media screen and (max-width:768px){.publication-title{font-size:2rem!important}}
