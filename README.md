@@ -43,7 +43,7 @@ LICENSE               CC BY 4.0
 | Task Planning and Decomposition | 33 |
 | Object Manipulation | 28 |
 | Spatial Reasoning and Navigation | 12 |
-| Scene Understanding and Perception | 6 |
+| Scene Understanding | 6 |
 | Reasoning | 6 |
 | Human-Robot Interaction | 6 |
 | Safety and Evaluation | 6 |
@@ -140,7 +140,7 @@ LICENSE               CC BY 4.0
 | 72 | osmAG-LLM | 2026 | Semantic map reasoner | Closed loop |
 | 73 | ImagineNav++ | 2026 | Best-view selector | Closed loop |
 
-### Scene Understanding and Perception
+### Scene Understanding
 
 | # | Work | Year | Role of the LM | When used |
 |---|---|---|---|---|
